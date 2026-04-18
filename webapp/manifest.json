@@ -136,7 +136,7 @@
             },
             "tableSettings": {
               "type": "ResponsiveTable",
-              "multiSelect": true
+              "multiSelect": false
             }
           }
         },
