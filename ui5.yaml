@@ -18,6 +18,7 @@ server:
         backend:
           - path: /sap
             url: https://7a456f9d-5fc0-4e0c-b7a7-81e65d431356.abap.us10.hana.ondemand.com
+            client: '100'
             destination: TRL_EN
     - name: fiori-tools-appreload
       afterMiddleware: compression
